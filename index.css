@@ -579,7 +579,7 @@ aside{
         z-index:500;
         width:100%;
         height:33rem;
-         animation: slide 16s infinite ease alternate-reverse running; 
+        /*animation: slide 16s infinite ease alternate-reverse running; */
 
     }
     .container:hover{
