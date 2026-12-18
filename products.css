@@ -343,8 +343,9 @@ main{
         
     }
     .legumes{
-        width:18rem;
+        width:16rem;
         height:28rem;
+        margin:auto 2rem;
     }
     .legume-items a{
         bottom:42px;
