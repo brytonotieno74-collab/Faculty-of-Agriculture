@@ -287,8 +287,10 @@ main{
     }
     .navigation{
         padding:1.3rem;
-        font-size:1.6rem;
         justify-content: center;
+    }
+    .navigation a{
+        font-size:1.3rem;
     }
     .logo{
         display:none;
