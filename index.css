@@ -478,7 +478,7 @@ aside{
         flex:0 0 70%;
         /* min-width:rem; */
         height:25rem;
-        animation: slide 16s infinite ease running;
+       /* animation: slide 16s infinite ease running;*/
     }
        @keyframes slide{
            0%{transform: translateX(0);}
