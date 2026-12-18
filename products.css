@@ -354,7 +354,7 @@ main{
     .products-items{
         display:grid;
         grid-template-columns:repeat(2,1fr);
-        gap:1px;
+        gap:5px;
     }
     .footer-container{
         font-size: 1.2rem;
