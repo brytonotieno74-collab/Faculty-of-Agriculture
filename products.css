@@ -351,6 +351,8 @@ main{
         width:75%;
     }
     .products-items{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
         gap:1px;
     }
     .footer-container{
