@@ -487,7 +487,8 @@ footer{
             flex:1 0 90%;
             scroll-behavior: smooth;
             width:100%;
-            scroll-snap-align: center;
+            height:28rem;
+            scroll-snap-align: start;
              scroll-snap-stop: always;
             /* animation: slide 16s infinite alternate-reverse running; */
         }
