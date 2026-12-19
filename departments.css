@@ -296,7 +296,7 @@ main,aside{
     .fa-chevron-left{
         font-size:1.4rem;
         position:relative;
-        left:100px;
+        left:20px;
     }
     .bi{
         position:relative;
@@ -312,7 +312,7 @@ main,aside{
         margin-left:12rem;
     }
      .logo{
-        right:160px;
+        right:20%;
     }
     .bi{
         position:relative;

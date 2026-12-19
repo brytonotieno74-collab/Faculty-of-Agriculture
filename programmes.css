@@ -140,6 +140,7 @@ main{
 .diploma-item a{
     text-decoration: none;
     display:flex;
+    text-align: center;
     justify-content: center;
     align-items: center;
     border:1px solid #1ddf17;
@@ -149,7 +150,8 @@ main{
     font-weight:600;
     background-color: hsl(120, 95%, 30%);
     border-radius:10px;
-    margin:0.5rem 8rem;
+    /* margin:0.5rem 8rem; */
+    width:auto;
     transition:1s linear; 
 }
 .diploma-item a:hover{
@@ -254,6 +256,14 @@ footer{
             margin:1rem 4rem;
             font-size:1.2rem;
         }
+}
+    @media(width>60rem) and (orientation: landscape){
+    .logo{
+        right:30%;
+    }
+    .products-items{
+        gap:11px;
+    }
 }
     @media(62rem>width>48rem){
         html{
@@ -474,7 +484,7 @@ footer{
         }
         .diploma-item{
             background: linear-gradient(to right, rgb(17, 151, 51),rgba(7, 8, 8, 0.7)),url(images/logos/idTANap0nl_logos.jpeg);
-            flex:1 0 100%;
+            flex:1 0 90%;
             scroll-behavior: smooth;
             width:100%;
             scroll-snap-align: center;

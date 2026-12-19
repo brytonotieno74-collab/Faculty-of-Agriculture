@@ -43,7 +43,7 @@ nav{
     gap:1rem;
     color:#ffff;
     background-color:hsl(125, 83%, 28%);
-    padding:2rem;
+    /* padding:2rem; */
 }
 .navigation ul{
     display: flex;
@@ -125,6 +125,7 @@ main{
 .seeds{
     border:1px solid #fff;
     border-radius: 10px;
+    width:20rem;
     margin:1rem auto;
 }
 .seeds h5{
@@ -141,13 +142,16 @@ main{
 }
 .seeds img{
     object-fit: cover;
+    display: flex;
+    position:relative;
+    z-index:-1;
     height:20rem;
-    width:20rem;
+    width:18rem;
     border-radius:20px
 }
 .legumes{
     display: flex;
-    gap:10px;
+    gap:5px;
     border-radius: 10px;
     max-width:21rem;
     scroll-snap-type: x mandatory;
@@ -164,13 +168,14 @@ main{
 }
 .legume-items h6{
     font-size:1.1rem;
-    margin:1rem auto;
+    margin:auto;
 }
 .products-items{
     display: flex;
+    flex:0 0 10%;
     justify-content: flex-start;
     flex-wrap: wrap;
-    gap:20px;
+    gap:2px;
 }
 .legume-items a{
     color:#fff;
@@ -267,13 +272,13 @@ main{
     }
     .fa-chevron-left{
         position:relative;
-        top:35px;
+        top:31px;
     }
     .logo{
         position: relative;
-        right:70px;
+        right:25%;
     }.navigation{
-        padding:1.5rem;
+        padding:1rem;
     }
     .navigation a{
         display: flex;
@@ -281,28 +286,46 @@ main{
         gap:20px;
     }
 }
+@media(width>60rem) and (orientation: landscape){
+    .logo{
+        right:130%;
+    }
+    .products-items{
+        gap:11px;
+    }
+}
+@media(36rem<=width<=48rem){
+
+}
 @media(width<35.995rem){
     html{
         font-size:55%;
+    }
+      .navigation a{
+        font-size: 1.1rem;
+        padding:0.2rem;
+    }
+    .icon{
+        font-size: 0.9rem;
     }
     .navigation{
         padding:1.3rem;
         justify-content: center;
     }
-    .navigation a{
-        font-size:1.3rem;
-    }
     .logo{
         display:none;
     }
     .fa-chevron-left{
-        margin-bottom:-1.5rem;
+        margin-bottom:-1.2rem;
     }
-    .icon{
-        font-size:0.7rem;
+      .search-bar{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width:65%;
     }
     .fa-magnifying-glass{
-        margin-left:1rem;
+        margin-left:-2px;
     }
     .Intro{
         font-size:1.5rem;
@@ -321,6 +344,7 @@ main{
         border:none;
     }
     .products-items{
+        /* border:2px solid #2d781b; */
         margin:auto;
     }
     .products h4{
@@ -344,8 +368,8 @@ main{
         
     }
     .legumes{
-        width:16rem;
-        height:28rem;
+        width:18rem;
+        height:24rem;
         margin:auto 2rem;
     }
     .legume-items a{
@@ -354,9 +378,13 @@ main{
         width:75%;
     }
     .products-items{
-        display:grid;
-        grid-template-columns:repeat(2,1fr);
-        gap:3px;
+        /* display: grid; */
+        grid-template-columns: repeat(2,1fr);
+        gap:5px;
+    }
+    .seeds img{
+        width:15rem;
+        height:22rem;
     }
     .footer-container{
         font-size: 1.2rem;
